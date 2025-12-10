@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>LED BLE (ESP32)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>LED BLE (ESP32)</h1>
+      <div class="controls">
+        <button id="btnConnect">Conectar</button>
+        <span id="status" class="status">Desconectado</span>
+      </div>
+
+      <section class="leds">
+        <div class="led-control">
+          <h2>LED 1</h2>
+          <button id="led1On" disabled>Ligar</button>
+          <button id="led1Off" disabled>Desligar</button>
+          <span id="led1State" class="ledState">—</span>
+        </div>
+
+        <div class="led-control">
+          <h2>LED 2</h2>
+          <button id="led2On" disabled>Ligar</button>
+          <button id="led2Off" disabled>Desligar</button>
+          <span id="led2State" class="ledState">—</span>
+        </div>
+
+        <div class="led-control">
+          <h2>LED 3</h2>
+          <button id="led3On" disabled>Ligar</button>
+          <button id="led3Off" disabled>Desligar</button>
+          <span id="led3State" class="ledState">—</span>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
